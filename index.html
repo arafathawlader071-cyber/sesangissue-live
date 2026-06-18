@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>잠실 LIVE</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="hero">
+        <a class="brand" href="./index.html" aria-label="잠실 LIVE">
+          <span class="dot"></span>
+          <span>잠실 LIVE</span>
+        </a>
+        <p>현재 현장을 송출 중인 채널을 한눈에 확인하세요.</p>
+      </header>
+
+      <section class="listHeader" aria-label="채널 목록 정보">
+        <span>채널</span>
+        <span id="countBadge">0개</span>
+      </section>
+
+      <section id="linkList" class="linkList" aria-live="polite"></section>
+    </main>
+
+    <template id="linkTemplate">
+      <article class="linkItem">
+        <strong class="name"></strong>
+        <a class="goBtn" target="_blank" rel="noreferrer">바로가기</a>
+      </article>
+    </template>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
